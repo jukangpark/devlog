@@ -8,7 +8,7 @@
   * [JWT 토큰을 활용한 프론트엔드 인증 및 재발행 시스템 구현](home/jwt.md)
   * [피그마 같은 데이터 시각화 편집툴을 만들자고? (작성중)](home/undefined-1.md)
   * [CRDT 란 무엇인가?](home/crdt.md)
-  * [서로의 행위를 존중해주는 실시간 undo / redo (작성중)](home/undo-redo.md)
+  * [서로의 행위를 존중해주는 실시간 undo / redo](home/undo-redo.md)
   * [E2E Test with PlayWright (작성중)](home/e2e-test-with-playwright.md)
   * [Ajax 요청 취소와 자동완성 (작성중)](home/ajax.md)
   * [Webpack 으로 프로젝트 초기 작업 하기 (작성중)](home/webpack.md)
