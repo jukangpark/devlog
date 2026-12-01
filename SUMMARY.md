@@ -7,7 +7,7 @@
   * [3D 모델링과 좌표계 설계 그리고 최적화 (작성중)](home/3d-1.md)
   * [JWT 토큰을 활용한 프론트엔드 인증 및 재발행 시스템 구현](home/jwt.md)
   * [피그마 같은 데이터 시각화 편집툴을 만들자고? (작성중)](home/undefined-1.md)
-  * [CRDT 란 무엇인가? (작성중)](home/crdt.md)
+  * [CRDT 란 무엇인가?](home/crdt.md)
   * [서로의 행위를 존중해주는 실시간 undo / redo (작성중)](home/undo-redo.md)
   * [E2E Test with PlayWright (작성중)](home/e2e-test-with-playwright.md)
   * [Ajax 요청 취소와 자동완성 (작성중)](home/ajax.md)
