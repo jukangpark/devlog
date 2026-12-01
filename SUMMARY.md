@@ -10,7 +10,7 @@
   * [CRDT 란 무엇인가?](home/crdt.md)
   * [서로의 행위를 존중해주는 실시간 undo / redo](home/undo-redo.md)
   * [E2E Test with PlayWright (작성중)](home/e2e-test-with-playwright.md)
-  * [Ajax 요청 취소와 자동완성 (작성중)](home/ajax.md)
+  * [Ajax 요청 취소와 자동완성](home/ajax.md)
   * [Webpack 으로 프로젝트 초기 작업 하기 (작성중)](home/webpack.md)
   * [번들링 최적화 Code Splitting](home/code-splitting.md)
   * [번들링 최적화 minify, uglify, 압축 (작성중)](home/minify-uglify.md)
