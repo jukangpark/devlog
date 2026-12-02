@@ -1,540 +1,377 @@
 ---
-description: CONTRIBUTING 문서와 CODE CONVENTION 을 작성해보자
-cover: >-
-  https://images.unsplash.com/photo-1716643406202-f3a5f212f827?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxOTcwMjR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3MjM2MjMxMjl8&ixlib=rb-4.0.3&q=85
+description: 폴스타 위젯 대시보드 release버전 10.2.3 사용자 메뉴얼입니다.
 coverY: 0
 ---
 
-# 협업 문서 작성하기
+# 위젯 대시보드 편집
 
-### 개요
+#### 위젯 대시보드 편집
 
-개발을 하다 보면, 각자의 코드 스타일이 조금씩 달라 다른 사람의 코드를 이해하는 데 예상보다 많은 리소스가 소모될 때가 있다. 이러한 비효율을 줄이기 위해, 팀 내 프론트엔드 개발자들 간의 협업을 원활하게 하고자 기여 관련 문서와 코드 컨벤션 문서를 작성하여 팀에 공유했다. 이 문서는 팀원들이 일관된 코드 스타일을 유지하고, 효율적인 협업을 지원하기 위해 마련한 것이다. 이를 통해 코드 리뷰 과정에서 발생할 수 있는 불필요한 논의나 오해를 줄이고, 팀의 전반적인 생산성을 높이는 데 기여할 수 있을 것이다.
+위젯 대시보드를 맵을 신규 혹은 기존의 위젯 대시보드를 편집할 수 있습니다. 생성시 기본으로 제공되는 레이아웃을 선택할 수 있으며. 자유롭게 변경할 수 있습니다.
 
+<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
+#### 노트
 
-## 💻 Contributing
+썸네일은 편집화면에서 주기적으로 생성하기 때문에 단기간 화면에 있을 경우 생성이 되지 않을 수 있습니다.
 
-### ✏️ 기여 방법
 
-lucida-doms 는 MR 을 통해 기여를 받습니다. 이 문서는 커밋 메시지 형식, 개발자 연락처, 그리고 lucida-doms에 기여하는 데 도움이 되는 기타 리소스에 대한 규칙을 설명합니다.
 
-#### 📞 연락처
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 대시보드 타이틀</td><td valign="top">대시보드의 타이틀을 표시합니다. 더블 클릭 시 타이틀을 변경할 수 있습니다.</td></tr><tr><td valign="top">2. 페이지 이름</td><td valign="top">페이지 이름을 표시합니다. 더블 클릭 시 이름을 변경할 수 있습니다.</td></tr><tr><td valign="top">3. 페이지 추가</td><td valign="top">신규 페이지를 추가할 수 있습니다.</td></tr><tr><td valign="top">4. 페이지 메뉴</td><td valign="top">페이지를 복사하거나 관리 메뉴를 팝업 할 수 있습니다.</td></tr><tr><td valign="top">5. 위젯</td><td valign="top">위젯을 표시합니다.</td></tr><tr><td valign="top">6. 위젯 크기 변경</td><td valign="top">클릭 후 드레그 하여 위젯의 크기를 변경할 수 있습니다.</td></tr><tr><td valign="top">7. 위젯 개별 메뉴</td><td valign="top">위젯을 복사/수정/삭제할 수 있습니다.</td></tr><tr><td valign="top">8. 위젯 추가</td><td valign="top">신규 위젯을 추가할 수 있습니다.</td></tr><tr><td valign="top">9. 레이아웃 저장</td><td valign="top">변경된 레이아웃을 저장합니다.</td></tr></tbody></table>
 
-기여 중에 궁금한 사항이 있으면 언제든지 문의해 주세요.
 
-* Slack: [lucida-doms](https://3-itp8560.slack.com/archives/C0682QN51U5)
 
-#### 📃 시작하기
+#### 위젯 대시보드 레이아웃
 
-* 이슈를 작성하여 기여하고자 하는 내용을 설명
-* 이슈를 해결하기 위한 브랜치를 생성
-* 변경 사항을 커밋
-* MR을 생성
-* MR을 검토하고 다른 개발자들에게 리뷰 받기
-* MR을 병합
+위젯 대시보드의 구성을 손쉽게 하기위해 레이아웃을 선택할 수 있습니다. 4가지의 시각화 레이아웃과 자유형태의 레이아웃이 있습니다. 사용자는 선택한 레이아웃을 이용하여 다양한 위젯 대시보드를 생성할 수 있습니다.
 
-### 👤 기여 흐름
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-기여자의 워크플로우는 대략적으로 다음과 같습니다:
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 균형형 대시보드</td><td valign="top">레이아웃은 균등하고 대칭적인 위젯 배치를 통해 데이터를 효과적으로 정리하고 비교할 수 있도록 합니다.</td></tr><tr><td valign="top">2. 강조형 대시보드</td><td valign="top">데이터의 중요도에 따라 위젯 크기를 달리하여 주요 정보를 효과적으로 전달하는 데 최적화되어 있습니다.</td></tr><tr><td valign="top">3. 계층형 대시보드</td><td valign="top">계층적이고 유연한 정보 배치를 통해 다양한 데이터 유형을 효과적으로 시각화할 수 있습니다.</td></tr><tr><td valign="top">4. 분할형 대시보드</td><td valign="top">작은 위젯과 큰 위젯의 조합으로 시각적 균형 유지와 데이터 비교 용이하여 중요한 데이터의 세부 정보를 한눈에 볼 수 있습니다.</td></tr><tr><td valign="top">5. 지유형태 레이아웃</td><td valign="top">사용자 선호에 따라 대시보드를 개인화하여 효율적인 정보 접근과 분석을 지원합니다.</td></tr></tbody></table>
 
-* 기여할 브랜치를 기반으로 브랜치를 생성하세요. 보통 develop 에서 시작합니다. ( 브랜치 이름이나 형식은 자유롭게 하되, 다른 개발자들이 이해하기 쉽게 작성하세요. )
-* 논리적인 단위로 커밋을 만드세요. ( rebase 와 squash 를 통해 커밋을 정리할 수 있습니다. 다른 개발자들이 이해하기 쉽게 작성하세요. )
-* 커밋 메시지가 올바른 형식으로 작성되었는지 확인하세요.
-* lucida-doms 에 MR 을 제출하세요.
-* MR 은 다른 개발자들에게 리뷰를 받아야 합니다. (변경사항이 올바르게 동작하는지 확인하고, 코드 컨벤션에 맞는지 확인합니다. 추가적으로 더 좋은 접근 방법이 있을 경우 공유합니다.)
-* 다른 개발자들이 looks good to me 라는 댓글을 남기면 MR 을 병합할 수 있습니다. ( 모두가 확인하는게 어려울 경우, 최소 1명의 개발자가 확인하면 됩니다. )
 
-**\[중요] 왠만하면 자기 자신이 Merge 하지 않도록 하고, 다른 개발자가 Merge 하도록 합니다.**
 
-Thanks for contributing!
+#### 위젯 대시보드 편집
 
-#### 🔨 코드 컨벤션
+위젯 대시보드는 여러 페이지로 구성되며 각 페이지에 위젯을 추가하여 최종적인 대시보드가 완성됩니다.
 
-코드 컨벤션은 다음의 문서를 참고하세요. Code Convention
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-#### ⚙️ 커밋 메시지 형식
+#### 노트
 
-우리는 러프한 커밋 메시지 규칙을 따릅니다. 제목 줄에는 전체적인 커밑 내용을 요약을 작성하고, 한 줄 띄운 후에는 자세한 내용을 작성합니다.<br>
+위젯 대시보드의 레이아웃 변경은 \[레이아웃 수정완료] 버튼을 눌러야 설정된 내용이 적용됩니다
 
-```
-axios 인터셉터 관련로직 리팩토링
 
-- 인터셉터 모듈 분리 및 리팩토링
-- 인터셉터 관련 로직 ts 로 마이그레이션
-- 인터셉터 관련 테스트 코드 작성
-```
 
-첫 번째 줄은 제목이며 70자 이내로 작성해야 하고, 두 번째 줄은 항상 비워둬야 합니다. 다른 줄은 80자 이내로 줄바꿈해야 합니다.
+#### 대상 선택
 
+위젯 대시보드의 데이터를 특정 대상을 선택할 수 있는 기능을 제공합니다.
 
+<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
 
 
-### CODE CONVENTION
+#### 대상 선택 설정
 
+대상 선택 버튼을 클릭하면 기능을 활성화할 수 있습니다. 그 후 추가 버튼을 눌러 필터 혹은 리소스를 추가하여 대상을 선택합니다.
 
+<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-## ✏️ Coding Conventions
 
-### 📄 목차
 
-* ✏️ Coding Conventions
-  * 📄 목차
-    * 명명 규칙
-    * 이벤트 핸들러
-    * 불린 반환 함수 : 반환 값이 boolean 인 경우에는 is 로 시작
-    * 전역변수를 최대한 지양합니다.
-    * var 는 절대 사용하지 않으며, 값이 변하지 않는 변수를 let 대신 const 로 선언합니다.
-    * 함수 표현식 대신 화살표 함수를 사용한다.
-    * 암시적 반환을 최대한 활용한다.
-    * Destructuring
-    * 템플릿 문자열
-    * 조건 확인하기
-    * 함수 선언할 때 JSDoc을 작성합니다.
-    * 타입정의
-    * 배열 타입 지정 하는 방법
-    * 타입 추론 ( Type Inference ) 를 최대한 활용합니다.
-    * 함수 작성 시 주의사항
-    * 테스트 코드 모듈 관리
-    * AJV 를 사용하여 API 요청 하여 외부 시스템과 동기화 할 때, validation 을 수행합니다.
-    * if 문 사용 시, 중첩 if 문을 최대한 줄입니다.
-    * 함수 작성시 결합도를 줄입니다.
-    * 마무리하며
+#### 대상 선택 적용
 
-**코딩 컨벤션**은 **읽고, 관리하기 쉬운 코드를 작성하기 위한 일종의 코딩 스타일 규약**입니다. 특히 자바스크립트는 다른 언어에 비해 유연한 문법 구조 (동적 타입, this 바인딩, 네이티브 객체 조작 가능)를 가지기 때문에 개발자간 통일된 규약이 없다면 코드의 의도를 파악하거나 오류를 찾기 어렵습니다. 코딩 컨벤션을 준수하면 가독성이 좋아지고, 잠재적 위험 요소를 줄여줍니다. 특히 규모가 큰 프로젝트일수록, 유지보수 비용을 줄여줍니다.
+대상 선택 버튼을 클릭하면 기능을 활성화할 수 있습니다. 그 후 추가 버튼을 눌러 필터 혹은 리소스를 추가하여 대상을 선택합니다.
 
-이 문서는 **프로그램의 성능을 해치지 않는 범위 내에서 가독성과 관리 용이성을 우선**하여 작성하였으며, ESLint 와 같은 **린터를 사용한다는 가정하에 린터로 검출할 수 없는 모호한 부분을 가이드합니다**.
+<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-#### 명명 규칙
 
-(매개) **변수,함수에는 카멜 케이스를 사용합니다**. 변수와 함수의 이름에는 카멜 케이스를 사용합니다. **예약어는 절대 사용하지 않습니다.**
 
-```javascript
-// Bad
-let class;
-let enum;
-let extends;
-let super;
-let const;
-let export;
-let import;
+#### 화면 설명
 
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 필터</td><td valign="top">대상 선택에서 선택한 필터를 표시합니다. 리소스를 선택할 경우 관리대상 필터가 추가됩니다.</td></tr><tr><td valign="top">2. 관리 대상</td><td valign="top">필터에 포함된 관리 대상을 표시합니다. 관리 대상을 클릭하면 선택할 수 있으며 다시 클릭하면 해제할 수 있습니다.</td></tr><tr><td valign="top">3. 대상 변경</td><td valign="top">현재 설정된 대상 정보를 변경합니다.</td></tr></tbody></table>
 
-// Bad
-function example(this) {
-    // 사용이 가능하긴 하지만 권장하지 않습니다.
-    console.log(this);
-}
+#### 페이지 추가
 
-example('hello'); // 'hello' 출력
+위젯 대시보드의 페이지는 \[새 페이지 추가]를 눌러 신규 페이지를 추가할 수 있습니다.
 
-```
+<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
-절대 변경되지 않는 개발자들끼리의 약속한 **상수**의 경우에는 영문 대문자 **스네이크 표기법**을 사용합니다.
 
-```javascript
-const FONT_FAMILY = "Spoqa Han Sans Neo" // 전역으로 사용될 폰트
-```
 
-생성자는 대문자 카멜 케이스를 사용합니다.
+#### 페이지 관리
 
-```javascript
-class ConstructorName {
-    //
-}
-```
+설정 메뉴에서 \[페이지 관리]를 팝업 할 수 있습니다. \[페이지 관리] 화면에서는 페이지의 리스트를 확인할 수 있으며 이름을 수정할 수 있습니다. 슬라이드 설정을 통하여 슬라이드 쇼를 지원합니다.
 
-#### 이벤트 핸들러
+<p align="center"> <img src="../.gitbook/assets/image (8).png" alt=""></p>
 
-```javascript
-// handleClick 을 채택하였습니다.
-const handleClick = () => {
-    // 이벤트 핸들러
-}
+#### 페이지 복제
 
-// onClick 은 사용하지 않습니다.
-// const onClick = () => {};
-```
+설정 메뉴에서 \[복제]를 선택하여 선택 중인 페이지를 복제할 수 있습니다. 선택 된 페이지의 모든 구성요소를 복제합니다. 복제된 페이지는 이름 뒤에 -Copied 가 붙습니다.
 
-#### 불린 반환 함수 : 반환 값이 boolean 인 경우에는 is 로 시작
+<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
-```javascript
-function isEven(num) {
-    return num % 2 === 0;
-}
-```
 
-#### 전역변수를 최대한 지양합니다.
 
-자바스크립트는 전역 변수에 기반을 둡니다. 모든 컴파일 단위는 하나의 공용 전역 객체 (window) 에 로딩 되기 때문에 전역변수는 언제든지 프로그램의 모든 부분에서 접근할 수 있기 때문에, 편하지만 위험합니다. 저희는 최대한 전역변수를 사용하지 않도록 노력합니다.
+#### 위젯 추가
 
-```javascript
-// Bad
-const myglobal = "hello";
-```
+\[위젯 추가] 클릭할 경우 새로운 위젯을 추가할 수 있습니다. 위젯은 \[차트 위젯]과 \[마크다운 위젯]으로 구성되어 있습니다.
 
-#### var 는 절대 사용하지 않으며, 값이 변하지 않는 변수를 let 대신 const 로 선언합니다.
+<figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
 
-```javascript
-// Bad
-var a = 1;
 
-// Good
-const a = 1;
-```
 
-#### 함수 표현식 대신 화살표 함수를 사용한다.
+#### 차트 위젯
 
-화살표 함수는 별도의 this 바인딩 없이 상위 컨텍스트에 바인딩되기 때문에 함수 표현식보다 혼란이 적으며 덜 장황하고 추론이 쉽습니다.
+지표를 선택하여 데이터를 확인하고 다양한 시각화 도구를 이용하여 중요한 정보를 표현할 수 있는 위젯 기능을 제공합니다.
 
-```javascript
-// Bad
-[1, 2, 3].map(function (x) {
-  const y = x + 1;
-  return x * y;
-});
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-// Good
-[1, 2, 3].map(x => {
-  const y = x + 1;
-  return x * y;
-});
+<figure><img src="../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
-// 예시 코드일 뿐입니다. 재사용되거나, 함수가 길어질 경우 콜백함수는 따로 분리하는 것이 좋습니다.
-```
 
-#### 암시적 반환을 최대한 활용한다.
 
-함수의 본체가 하나의 표현식이면 중괄호를 생략하고 암시적 반환을 사용할 수 있다. 그 외에는 return문을 명시해야 합니다.
+#### Visualization 선택
 
-```javascript
-// Bad
-[1, 2, 3].map(number => {
-  const nextNumber = number + 1;
-  `A string containing the ${nextNumber}.`;
-});
-// 위 처럼 작성하면, 객체를 리턴한다는걸 조금 자세히 봐야 합니다. 이런 경우에는 return을 명시하는 것이 좋습니다.
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. Text Value Card</td><td valign="top">선택된 데이터의 최근 데이터를 표시합니다.</td></tr><tr><td valign="top">2. Line Chart</td><td valign="top">선택된 데이터를 Line Chart로 표시합니다.</td></tr><tr><td valign="top">3. Bar Chart</td><td valign="top">선택된 데이터를 Bar Chart로 표시합니다.</td></tr><tr><td valign="top">4. Area Chart</td><td valign="top">선택된 데이터를 Area Chart로 표시합니다.</td></tr><tr><td valign="top">5. Pie Chart</td><td valign="top">선택된 데이터를 Pie Chart로 표시합니다.</td></tr></tbody></table>
 
-// Good - 암시적 return을 사용 (return 하는 데이터가 객체가 아닌 경우) 이렇게 작성해도 무관합니다.
-[1, 2, 3].map(number => `A string containing the ${number + 1}.`);
-```
 
-#### Destructuring
 
-오브젝트의 프로퍼티에 접근할 때는 최대한 비구조화 할당을 사용을 지향합니다.
+#### 데이터 선택
 
-```javascript
-// Bad
-function getFullName(user) {
-  const firstName = user.firstName;
-  const lastName = user.lastName;
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">6. 지표</td><td valign="top">표시할 지표를 선택합니다.</td></tr><tr><td valign="top">7. 대상기준</td><td valign="top">대상 기준을 선택합니다.</td></tr><tr><td valign="top">8. 표시기준</td><td valign="top">표시 기준을 선택합니다. 기본은 [평균]이며 [최소], [최대]로 변경할 수 있습니다.</td></tr><tr><td valign="top">9. 개별 표시 선택</td><td valign="top">개별 표시 선택을 할 수 있으며 [Host], [Name]으로 표시할 수 있습니다.</td></tr></tbody></table>
 
-  return `${firstName} ${lastName}`;
-}
 
-// Bad
-const first = arr[0];
-const second = arr[1];
 
-// Good
-function getFullName(obj) {
-  const {firstName, lastName} = obj;
+#### 데이터 표시
 
-  return `${firstName} ${lastName}`;
-}
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">10. 위젯 타이틀</td><td valign="top">위젯 타이틀을 표시합니다.</td></tr><tr><td valign="top">11. 데이터 포멧</td><td valign="top">Text Value Card 선택시 표시되며 소수점을 선택할 수 있습니다.</td></tr><tr><td valign="top">12. 데이터 비교</td><td valign="top">선택된 지표에 해당하는 이전 데이트를 함께 표시할 수 있습니다.</td></tr><tr><td valign="top">13. 위젯 강조 표시</td><td valign="top">[상위 조건]과 [하위 조건]을 이용하여 위젯 강조 표시를 선택할 수 있습니다.</td></tr><tr><td valign="top">14. 차트 레전드</td><td valign="top">Text Value Card 이외의 Chart 선택시 표시되며 레전드 표시여부를 선택할 수 있습니다..</td></tr></tbody></table>
 
-// Good
-const [first, second] = arr;
 
-// Good
-function getFullName({firstName, lastName}) {
-  return `${firstName} ${lastName}`;
-}
-```
 
-새로운 이름으로 변수에 할당 할 때는 꼭 Destructuring을 사용하지 않아도 된다. (둘다 상관 없습니다. 너무 피곤해지니까..)
+#### 지표 연산
 
-```javascript
-// Good
-const changeFirstName = user.firstName;
+차트 위젯에서 지표가 두개 이상일 일 경우 지표 연산을 제공합니다. 지표 연산은 선택된 모든 지표를 평균/합산/최대/최소 로 연산을 할 수 있습니다. 개별 지표로 사칙연산을 지원합니다.
 
-// Good
-const {firstName: changeFirstName} = user;
-```
+<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
-#### 템플릿 문자열
 
-**변수 등을 조합해서 문자열을 생성하는 경우 템플릿 문자열을 이용합니다.** 자바스크립트에서 문자열을 보다 쉽고 명확하게 다룰 수 있어 코드 복잡도가 낮아집니다.
 
-```javascript
-// Bad
-function sayHi(name) {
-  return "How are you, " + name + "?" ;
-}
+#### 노트
 
-// Bad
-function sayHi(name) {
-  return ["How are you, ", name, "?"].join();
-}
+사칙연산은 +, -, \*, / 와 개별 지표 (A, B, C …) 만 사용할 수 있으며 숫자 형식은 사용할 수 없습니다.
 
-// Bad - 일반적인 경우, 쌍따옴표를 사용
-function sayHi(name) {
-  return "How are you name?";
-}
 
-// Good
-function sayHi(name) {
-  return `How are you, ${name}?`;
-}
-```
 
-#### 조건 확인하기
+#### 마크다운 위젯
 
-**삼중 등호 연산자인 ===, !==만 사용합니다.** 이건 지향하는게 아니라 **필수**입니다. ==이나 !=는 암묵적 캐스팅으로 타입에 관계없이 판단되어 조건문의 의도를 파악하기 어렵고 버그로 이어집니다.
+마크다운을 이용하여 공지사항, 제목, 중요한 내용을 작성하거나 이미지를 추가하거나 링크를 표현할 수 있는 위젯 기능을 제공합니다. Sync Scroll 기능을 사용하면 마크다운과 미리보기가 연동되어 표시됩니다.
 
-```javascript
+<p align="center"> <img src="../.gitbook/assets/image (14).png" alt=""></p>
 
-const numberB = 777;
 
-// Bad - 절대 이렇게 작성하지 않도록 합니다.
-if (numberB == '777') {
-  ...
-}
 
-// Good
-if (numberB === 777) {
-  ...
-}
-```
+#### 티커 위젯
 
-#### 함수 선언할 때 JSDoc을 작성합니다.
+현재 발생된 알람이나 공지사항을 티커 형식으로 표현할 수 있는 위젯 기능을 제공합니다.
 
-**함수를 작성할 때, JSDoc을 작성하여 함수의 역할과 파라미터, 반환값에 대한 설명을 작성합니다.** TS 타입이 존재하는 경우, 타입을 명시하고, 그렇지 않을 경우 데이터 타입을 명시합니다. 아래 예시 코드를 보면 selectedNodeIds는 string\[] 타입이고, project는 Project 타입이라는 것을 알 수 있습니다.
+<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
-```javascript
-import Project from "@builderTypes/builder/Project";
-import getCopiedNodes from "./getCopiedNodes";
+#### 대상 선택
 
-/**
-    @param {boolean} isSelectedNothing - 선택된 노드가 없는지 여부
-    @param {string[]} selectedNodeIds - 선택된 노드 아이디 배열
-    @param {Project} project - 전역 상태 관리 객체
-    @description - 선택된 노드가 없으면 아무것도 하지 않고, 선택된 노드가 있으면 선택된 노드를 복사하여 localStorage에 저장한다.
- */
-const handleCopy = (
-  isSelectedNothing: boolean,
-  selectedNodeIds: string[],
-  project: Project
-) => {
-  if (isSelectedNothing) return;
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 위젯 타입</td><td valign="top">위젯 타입을 선택합니다. [알람]과 [공지] 중에 선택할 수 있습니다..</td></tr><tr><td valign="top">2. 필터</td><td valign="top">대상의 필터를 설정합니다.</td></tr><tr><td valign="top">3. 알람 등급</td><td valign="top">위젯 타입이 [알람]일 경우에만 표시가 되며 표시를 원하는 알람 등급을 토글 합니다.</td></tr></tbody></table>
 
-  const newCopiedNodes = getCopiedNodes(selectedNodeIds, project.nodeTree);
 
-  localStorage.setItem("copiedNodes", JSON.stringify(newCopiedNodes));
-};
 
-export default handleCopy;
+#### 표시 설정
 
-```
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">4. 표시 개수</td><td valign="top">화면에 표시할 개수를 설정합니다. 최대 5개까지 표시가 가능합니다.</td></tr><tr><td valign="top">5. 메시지 롤링</td><td valign="top">메시지 롤링 여부를 설정합니다.</td></tr><tr><td valign="top">6 텍스트 방향</td><td valign="top">메시지 롤링시 텍스트의 방향을 설정합니다.</td></tr><tr><td valign="top">7. 메시지 롤링</td><td valign="top">메시지 롤링 시간을 설정합니다.</td></tr></tbody></table>
 
-#### 타입정의
 
-중복된 타입 정의를 최대한 줄이고, 타입을 재사용할 수 있도록 노력합니다. 상속을 통해 타입을 재사용할 수 있습니다. **Interface 로 정의된 타입은 prefix 로 I 를 붙이고, Type 으로 정의된 타입은 prefix 로 T 를 붙입니다.** 상속이 필요한 경우, 타입을 정의할 때 interface 를 사용합니다. type 은 상속이 불가능합니다. 상속이 필요하지 않은 경우 type 을 사용하도록 지향합니다. (절대적 규칙은 아닙니다. 개발자가 만약 나중에 상속이 필요하다는 판단이 들면 interface 로 작성해도 무방합니다.)
 
-```javascript
-// Bad
-interface Project {
-  id: string;
-  name: string;
-  description: string;
-}
+#### 가용성 위젯
 
-// Good
-interface IProject {
-  id: string;
-  name: string;
-  description: string;
-}
+선택된 대상의 가용성을 그룹화 하고 강조 효과를 이용하여 사용자가 인지하기 쉽게 할 수 있는 위젯 기능을 제공합니다.
 
-// Bad
-type Project = {
-  id: string;
-  name: string;
-  description: string;
-};
+<figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
-// Good
-type TProject = {
-  id: string;
-  name: string;
-  description: string;
-};
-```
 
-**전역적으로 사용하게 되는 타입은 types 폴더에 정의하여 사용합니다.**
 
-```javascript
-// types/IProject.ts
-interface IProject {
-  id: string;
-  name: string;
-  description: string;
-}
+#### 대상 선택
 
-export default IProject;
-```
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 위젯 타입</td><td valign="top">위젯 타입을 선택합니다. [도메인]과 [태그] 중에 선택할 수 있습니다..</td></tr><tr><td valign="top">2. 도메인</td><td valign="top">대상의 도메인을 선택합니다.</td></tr></tbody></table>
 
-전역적으로 사용하지 않는 타입은 해당 파일 내에서 작성하거나, 해당 파일이 포함된 폴더 하위에서 작성합니다. (전역적으로 사용하지 않는 타입은 해당 파일 내에서 작성하는 것이 좋습니다.) 헥사곤 차트에서만 사용될 타입들을 types.ts 파일에 모두 작성하거나, 해당 파일 내부에 작성합니다. **이건 컨벤션으로 모든 경우의 수를 세세하게 다루기 어렵기 때문에,** 개발자가 생각하였을 때 타입이 너무 많아 모듈로 분리해야될 경우에는 분리하는 것이 좋습니다. 만약 타입이 너무 많지 않다면, 해당 파일 내부에 작성하는 것이 좋습니다.
 
-#### 배열 타입 지정 하는 방법
 
-배열에는 타입을 지정하는 방법이 여러개가 있습니다. 그 중에서도 가장 많이 사용되는 방법은 아래와 같습니다.
+#### 기본 설정
 
-```javascript
-// Bad
-const arr: Array<string> = ['a', 'b', 'c'];
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">3. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">4. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr><tr><td valign="top">5. 레이아웃</td><td valign="top">가용성 위젯을 표현할 레이아웃을 설정합니다. 원하는 곳을 클릭하면 해당 레이아웃으로 설정됩니다.</td></tr></tbody></table>
 
-// Good
-const arr: string[] = ['a', 'b', 'c']; // 이 방법을 사용하도록 합니다ㅏ.
-```
 
-#### 타입 추론 ( Type Inference ) 를 최대한 활용합니다.
 
-타입 스크립트는 타입 추론을 통해 변수의 타입을 추론합니다. 타입 추론을 최대한 활용하여 코드를 작성합니다. 굳이 명시하지 않아도 되는 타입은 명시하지 않습니다. (경제성)
+#### 표시 설정
 
-```javascript
-// Bad
-const a: number = 1;
-const b: number = 2;
-const c: number = a + b;
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">6. 애니메이션 효과</td><td valign="top">강조 조건에 맞을 경우 애니메이션 효과 여부를 설정합니다.</td></tr><tr><td valign="top">7. 아이콘 표시</td><td valign="top">대상의 아이콘의 표시 여부를 설정합니다.</td></tr></tbody></table>
 
 
-// Good
-const a = 1;
-const b = 2;
-const c = a + b;
-```
 
-#### 함수 작성 시 주의사항
+#### 위젯 강조 표시
 
-**함수의 매개변수를 최대한 줄이고, 하나의 역할만 수행하도록 작성합니다.** 함수의 역할이 많아지면, 함수를 분리하여 작성합니다. 함수는 **순수 함수**로 작성합니다. 함수 내부에서 외부의 상태를 변경하지 않도록 주의합니다. **SOLID 원칙**을 준수하도록 코드를 작성합니다. 코드리뷰 시 SOLID 원칙을 준수하는지 확인합니다.
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">8. 강조 조건</td><td valign="top">강조 조건을 설정합니다.</td></tr></tbody></table>
 
-참고자료 : https://fe-developers.kakaoent.com/2023/230330-frontend-solid/
 
-#### 테스트 코드 모듈 관리
 
-테스트 코드는 최대한 작성하도록 노력합니다. 테스트 코드는 코드의 안정성을 보장하고, 코드 리팩토링 시 안정성을 보장합니다. **작성된 모듈에 대한 테스트 코드를 바로 옆에 두도록 합니다.** (테스트 코드는 해당 모듈과 같은 폴더에 작성합니다.) 글로벌 패턴의 장점은 테스트 커버리지를 한눈에 볼 수 있다는 장점이 존재하고, 테스트 코드 작성하게 될 때, 실제 함수를 import 해야하는데, 경로가 길어지면 테스트 코드 작성이 어려워질 수 있기 때문에, 글로벌 패턴을 사용합니다.
+#### 멀티 카드 위젯
 
-저도 이 부분을 고민을 많이 했었는데, 현직자들의 의견을 취합하여 작성하였습니다. 더 많은 정보를 원하시면 아래 링크를 참고해주세요.
+선택된 대상의 성능 정보를 카드 형식으로 볼 수 있으며 차트와 동시에 볼 수 있는 위젯 기능을 제공합니다.
 
-https://careerly.co.kr/qnas/4968
+<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
-#### AJV 를 사용하여 API 요청 하여 외부 시스템과 동기화 할 때, validation 을 수행합니다.
+<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
-**로직에 스키마를 확인하는 코드를 작성하지 않습니다.** AJV 를 사용하여 우선 해당 함수에서 인자로 받은 데이터에 대한 데이터 유효성 검사를 수행한 이후에 로직을 수행하도록 합니다.
+#### 대상 선택
 
-```javascript
-// Bad 이렇게 작성하지 않도록 합니다. 로직에 스키마를 확인하는 코드를 작성하지 않습니다.
-function createProject(project) {
-  if (!project.id) {
-    throw new Error("id is required");
-  }
-  if (!project.name) {
-    throw new Error("name is required");
-  }
-  if (!project.description) {
-    throw new Error("description is required");
-  }
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 지표 선택</td><td valign="top">카드에 표시할 지표를 선택합니다. [추가] 버튼을 클릭하여 다중으로 추가가 가능합니다.</td></tr></tbody></table>
 
-  // 로직 수행
-}
 
-// Good
-import Ajv from "ajv";
-import IProject from "./types/IProject";
 
-const ajv = new Ajv();
+#### 기본 설정
 
-const schema = {
-  type: "object",
-  properties: {
-    id: { type: "string" },
-    name: { type: "string" },
-    description: { type: "string" },
-  },
-  required: ["id", "name", "description"],
-  additionalProperties: false,
-};
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">2. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">3. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr><tr><td valign="top">4. 레이아웃</td><td valign="top">멀티 카드 위젯을 표현할 레이아웃을 설정합니다. 원하는 곳을 클릭하면 해당 레이아웃으로 설정됩니다.</td></tr></tbody></table>
 
-const validate = ajv.compile(schema);
+#### 데이터 표현
 
-function createProject(project: IProject) {
-  const valid = validate(project);
-  if (!valid) {
-    throw new Error("invalid project");
-  }
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">5. 정렬</td><td valign="top">카드에 표시되는 텍스트 정렬합니다.</td></tr><tr><td valign="top">6. 폰트 크기</td><td valign="top">카드에 표시되는 텍스트의 폰트 크기를 설정합니다.</td></tr></tbody></table>
 
-  // 로직 수행
-}
 
-```
 
-#### if 문 사용 시, 중첩 if 문을 최대한 줄입니다.
+#### 표시 설정
 
-**if 문을 사용할 때, 중첩 if 문을 최대한 줄이도록 노력합니다.** 중첩 if 문은 가독성을 떨어뜨리고, 코드의 복잡도를 높입니다. 중첩 if 문을 최대한 줄이도록 노력합니다.
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">7. 차트 사용</td><td valign="top">멀티 카드에 추가적으로 차트를 표시할지 여부를 설정합니다.</td></tr><tr><td valign="top">8. 차트 종류</td><td valign="top">차트의 종류를 설정합니다.</td></tr><tr><td valign="top">9. 차트 위치</td><td valign="top">차트를 표시할 위치를 설정합니다.</td></tr><tr><td valign="top">10. 비교 데이터</td><td valign="top">카드에 표시할 비교 데이터를 설정합니다.</td></tr></tbody></table>
 
-```javascript
-// Bad
+#### 위젯 강조 표시
 
-if (condition1) {
-  if (condition2) {
-    // 로직 수행
-  }
-}
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">11. 강조 스타일</td><td valign="top">강조 스타일을 설정합니다.</td></tr><tr><td valign="top">12. 강조 조건</td><td valign="top">강조 조건을 설정합니다.</td></tr></tbody></table>
 
-// Good
-if (condition1 && condition2) {
-  // 로직 수행
-}
-```
 
-#### 함수 작성시 결합도를 줄입니다.
 
-함수를 작성할 때, 함수의 결합도를 줄이도록 노력합니다. 함수의 결합도가 높으면, 함수의 재사용성이 떨어지고, 유지보수가 어려워집니다. 함수의 결합도를 줄이도록 노력합니다.
+#### TopN 위젯
 
-```javascript
-// Bad
-function createProject(project) {
-  if (!project.id) {
-    throw new Error("id is required");
-  }
-  if (!project.name) {
-    throw new Error("name is required");
-  }
-  if (!project.description) {
-    throw new Error("description is required");
-  }
+선택된 대상의 성능 정보를 TopN으로 볼 수 있으며 TopN에 표시된 지표의 이력정보를 차트로 볼 수 있는 위젯 기능을 제공합니다.
 
-  // 로직 수행
-}
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-// Good
-function validateProject(project) {
-  // validation 도 ajv 를 사용하여 수행합니다.
-  // 그리고 발리데이션을 수행하는 로직을 아예 따로 분리하도록 합니다.
-  // 하나의 함수는 최대한 하나의 역할만 수행하도록 합니다. SRP 원칙을 준수합니다.
-}
 
-function createProject(project) {
-  validateProject(project);
 
-  // 로직 수행
-}
-```
+#### 대상 선
 
-#### 마무리하며
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 지표 선택</td><td valign="top">TopN으로 표시할 지표를 선택합니다.</td></tr></tbody></table>
 
-컨벤션보다 더 중요한 원칙은 **코드의 일관성**과 **가독성**을 높이는 것입니다. 코드를 작성할 때, 다른 개발자가 코드를 읽었을 때, 이해하기 쉽고, 유지보수가 쉽도록 작성하는 것이 중요합니다. 코드 컨벤션은 이러한 원칙을 지키기 위한 **도구로 사용되어야 합니다**. 코드 컨벤션과 관련하여 더 좋은 접근 방법이 있다면, 언제든지 변경할 수 있습니다. 코드 컨벤션의 가장 중요한 목적은 코드의 일관성과 가독성을 높이는 것입니다. 그리고 무엇보다 경제적인 측면에서 목적을 달성하기 위해 최대한 리소스를 절약하는데 포커스를 둡니다. 코드 컨벤션은 규약일 뿐이며, 법칙이 아니기 때문에 최소한의 가이드라인을 제시하고, 개발자가 이를 따르도록 유도하는 것이 중요합니다.
 
-컨벤션 작성자 : [박주강](https://github.com/jukangpark)
+
+#### 기본 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">2. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">3. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 표시 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">4. TopN 구성</td><td valign="top">TopN으로 표시할 정보를 설정합니다.</td></tr><tr><td valign="top">5. 차트 사용</td><td valign="top">TopN에 추가적으로 차트를 표시할지 여부를 설정합니다.</td></tr><tr><td valign="top">6. 그리드 사용</td><td valign="top">TopN테이블을 표시할지 여부를 설정합니다.</td></tr><tr><td valign="top">7. 차트 종류</td><td valign="top">차트의 종류를 설정합니다.</td></tr><tr><td valign="top">8. 차트 위치</td><td valign="top">차트를 표시할 위치를 설정합니다.</td></tr><tr><td valign="top">9. 단위 표시</td><td valign="top">단위 표시여부를 설정합니다.</td></tr><tr><td valign="top">10. 데이터 포멧</td><td valign="top">표시할 성능 정보의 데이터 포멧을 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 위젯 강조 표시
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">11. 강조 스타일</td><td valign="top">강조 스타일을 설정합니다.</td></tr><tr><td valign="top">12. 강조 조건</td><td valign="top">강조 조건을 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 게이지 차트 위젯
+
+선택된 대상의 성능 정보를 게이지 차트로 볼 수 있는 위젯 기능을 제공합니다.
+
+<figure><img src="../.gitbook/assets/image (80).png" alt=""><figcaption></figcaption></figure>
+
+
+
+#### 대상 선택
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 지표 선택</td><td valign="top">게이지 차트로 표시할 지표를 선택합니다. [추가] 버튼을 클릭하여 다중으로 추가가 가능합니다.</td></tr></tbody></table>
+
+
+
+#### 기본 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">2. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">3. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr><tr><td valign="top">4. 레이아웃</td><td valign="top">게이지 차트 위젯을 표현할 레이아웃을 설정합니다. 원하는 곳을 클릭하면 해당 레이아웃으로 설정됩니다.</td></tr></tbody></table>
+
+
+
+#### 위젯 강조 표기
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">5. 임계치</td><td valign="top">게이지 차트의 임계치 여부를 설정합니다. 임계치 여부 설정을 True 하면 각 게이지별로 임계치를 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 맵 위젯
+
+선택된 토폴로지 정보와 를 볼 수 있는 위젯 기능을 제공합니다.
+
+<figure><img src="../.gitbook/assets/image (81).png" alt=""><figcaption></figcaption></figure>
+
+
+
+#### 대상 선택
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 위젯 타입</td><td valign="top"><p>위젯 타입을 선택합니다. [토폴로지맵], [네트워크 자동맵], [태그맵], [파드맵], [파드뷰], [서비스맵] 중에 선택할 수 있습니다.</p><p>위젯 타입에 따라 선택되는 항목이 다르며 기본 값은 [토폴로지맵] 으로 이미 생성된 토폴로지맵을 선택할 수 있는 대상 선택이 표시됩니다.</p></td></tr><tr><td valign="top">2. 대상 선택</td><td valign="top"><p>초기 화면은 토폴로지맵을 선택할 수 있는 대상 선택이 표시됩니다.</p><p>위젯 타입에 따라 선택할 수 있는 대상 선택이 다릅니다.</p><p> </p><p>[토폴로지맵] : 이미 생성된 토폴로지 목록에서 표시합니다. [추가] 버튼을 클릭하여 다중으로 추가가 가능하며 슬라이드 보기가 활성화됩니다.</p><p>[서비스맵] : 서비스 맵 타입을 표시합니다. 현재는 [서비스 목록] 만 있으며  생성된 APM의 서비스맵을 왼쪽에 목록으로 표시합니다. 체크 버튼을 이용하여 다중 선택이 가능합니다.</p><p>[나머지] : 필터링 할 수 있는 화면이 표시됩니다.</p></td></tr></tbody></table>
+
+
+
+#### 기본 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">3. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">4. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr></tbody></table>
+
+
+
+
+
+#### 표시 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">5. 슬라이드 설정</td><td valign="top">슬라이드 보기를 설정합니다. 슬라이드 보기를 설정하지 않고 다중 토폴로지를 선택하면 선택된 토폴로지가 전부 표시됩니다.</td></tr></tbody></table>
+
+
+
+#### 테이블 위젯
+
+테이블 형태의 데이터를 쉽게 확인할 수 있는 위젯 기능을 제공합니다.
+
+<figure><img src="../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+
+
+
+#### 대상 선택
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 위젯 타입</td><td valign="top">위젯 타입을 선택합니다. [알람], [이벤트], [관리항목], [사용자 정의 항목] 중에 선택할 수 있습니다. [관리항목]과 [사용자 정의 항목]을 선택하면 하위 메뉴를 선택할 수 있습니다.</td></tr><tr><td valign="top">2. 분류</td><td valign="top">대상의 필터를 선택합니다.</td></tr><tr><td valign="top">3. 알람 등급</td><td valign="top">위젯 타입이 [알람]일 경우에만 표시가 되며 표시를 원하는 알람 등급을 토글 합니다.</td></tr></tbody></table>
+
+
+
+#### 기본 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">4. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">5. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 표시 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">6. 목록 개수</td><td valign="top">목록에 표시할 개수를 설정합니다.</td></tr><tr><td valign="top">7. 컬럼 설정</td><td valign="top">컬럼의 위치, 넓이, 표시여부를 설정합니다.</td></tr></tbody></table>
+
+
+
+#### 네트워크 인터페이스 위젯
+
+선택된 네트워크 대상의 인터페이스 정보를 분류별로 볼 수 있는 위젯 기능을 제공합니다. 인터페이스 차트를 제공하여 각각의 정보를 확인할 수 있습니다.
+
+<figure><img src="../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+
+
+
+#### 대상 선택
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1. 위젯 타입</td><td valign="top">위젯 타입을 선택합니다. [필터], [태그] 중에 선택할 수 있습니다.</td></tr><tr><td valign="top">2. 분류</td><td valign="top">대상의 필터를 선택합니다.</td></tr></tbody></table>
+
+&#x20;
+
+#### 기본 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">3. 위젯 타이틀</td><td valign="top">위젯 타이틀을 설정합니다.</td></tr><tr><td valign="top">4. 위젯 설명</td><td valign="top">위젯 설명을 설정합니다.</td></tr></tbody></table>
+
+&#x20;
+
+&#x20;
+
+#### 표시 설정
+
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">5. 차트 사용</td><td valign="top">차트 사용여부를 설정합니다.</td></tr><tr><td valign="top">6. 분류</td><td valign="top">분류 표시여부를 설정합니다.</td></tr></tbody></table>
+
+
+
