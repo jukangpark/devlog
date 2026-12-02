@@ -61,9 +61,9 @@ description: 카톡봇 하나로 월 6만 원. 작지만 진짜 고객이 진짜
 폴더를 복사하면 버그 하나를 일곱 번 고쳐야 한다. 그래서 **Docker 이미지는 하나만 만들고, 환경변수 `SITE_KEY` 하나로 방을 고르게** 했다.
 
 ```
-          ┌─ SITE_KEY=nomore  → nomore.db  · 전체 기능 · 웹사이트
-Docker  ──┼─ SITE_KEY=gidol   → gidol.db   · 게임 빼고 · 봇 이름 변경
-이미지 1개 ├─ SITE_KEY=busan   → busan.db   · 명령 3개만 (라이트 요금제)
+          ┌─ SITE_KEY=room-a  → room-a.db  · 전체 기능 · 웹사이트
+Docker  ──┼─ SITE_KEY=room-b  → room-b.db  · 게임 빼고 · 봇 이름 변경
+이미지 1개 ├─ SITE_KEY=room-c  → room-c.db  · 명령 3개만 (라이트 요금제)
           └─ ...
 ```
 
@@ -232,7 +232,7 @@ Claude ──tools/call──▶ 봇의 /mcp ──▶ SQLite (방 DB)
 | 방 통계  | `period_overview` · `activity_pattern` · `room_demographics` · `laugh_hits` · `mentions`     | "어제 방 어땠어?", "야행성 순위", "이번 주 빵 터진 말"           |
 | 활동·게임 | `level_ranking` · `attendance` · `exp_ledger` · `cash_ledger` · `games_vote` · `relay_novel` | "출석 1등 누구야?", "내 경험치 어디서 벌었어?", "지난 밸런스게임 결과"  |
 | 모임    | `moim_list` · `moim_pair` · `settle_info`                                                    | "나랑 벙 제일 많이 같이 간 사람?", "정산 안 보낸 사람 누구야?"       |
-| 기타    | `command_help` · `weather`                                                                   | "출석 명령 어떻게 써?", "내일 부산 날씨"                     |
+| 기타    | `command_help` · `weather`                                                                   | "출석 명령 어떻게 써?", "내일 서울 날씨"                     |
 
 여기서 지킨 원칙이 하나 있다.
 
