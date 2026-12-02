@@ -2,6 +2,7 @@
 
 * [Home](README.md)
   * [프로젝트](home/undefined.md)
+  * [돈 버는 서비스를 만들어보자!](home/money.md)
   * [1대1 개발 멘토링 후기](home/1-1.md)
   * [3D 데이터 센터 모니터링 솔루션 프로젝트](home/3d.md)
   * [3D 모델링과 좌표계 설계 그리고 최적화](home/3d-1.md)
